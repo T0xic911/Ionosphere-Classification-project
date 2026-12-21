@@ -74,6 +74,7 @@ The project uses two classification algorithms:
 The models will be evaluated using:
 
 - Accuracy Score
+- Confusion Matrix
 
 The results of both models will be compared to identify their classification performance.
 
