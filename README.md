@@ -43,11 +43,7 @@ ionosphere-classification-project/
 ├── report/
 │   └── final_report.md
 │
-├── results/
-│   └── metrics/
-│
-├── requirements.txt
-│
+|
 └── README.md
 ```
 
