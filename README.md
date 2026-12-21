@@ -8,10 +8,11 @@ A Machine Learning project that classifies radar signals from the ionosphere int
 
 | Name | Role |
 |------|------|
-| Yousef Mohsen Osman | |
-| Yousef Mohamed Hatem | |
-| Yousef Gamal Fouad | |
-| Yousef Nagaty Saad | |
+| Yousef Mohsen Osman | GaussianNB and LogisticRegression Model Training|
+| Yousef Mohamed Hatem | Dataset Exploration|
+| Yousef Gamal Fouad | Importing And Loading Dataset|
+| Yousef Nagaty Saad | Selecting Features and Target|
+| Yousef Ahmed Mostafa | Splitting the Dataset|
 
 ## Dataset
 
